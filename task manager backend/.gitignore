@@ -1,0 +1,4 @@
+# used for not uploading the files in github....
+
+.env 
+node_modules 
